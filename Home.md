@@ -1,2 +1,2 @@
 Welcome to the cooljs wiki!
-[new Page|newPage]
+[Best](https://github.com/algoverse/cooljs/wiki/Best)
